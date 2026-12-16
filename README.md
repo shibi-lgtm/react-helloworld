@@ -21,7 +21,7 @@ first, you should install node and npm.
 ```javascript
     "scripts": {
       "test": "echo \"Error: no test specified\" && exit 1",
-      "start": "webpack-dev-server --hot"
+      "start": "webpack serve --mode development --hot"
     }
 ```
 
